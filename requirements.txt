@@ -1,0 +1,12 @@
+# 文档自动化工具依赖
+# 安装命令: pip install -r requirements.txt
+
+# Word文档处理
+python-docx>=0.8.11
+
+# PDF处理
+PyPDF2>=3.0.0
+
+# Word转PDF (Windows需要安装LibreOffice或Microsoft Word)
+# 在Windows上可以使用 docx2pdf
+docx2pdf>=0.1.8
